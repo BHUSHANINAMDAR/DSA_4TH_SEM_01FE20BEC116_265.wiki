@@ -848,6 +848,8 @@ int main() {
 
 ## Question number: 6
 ### Question:Given a doubly linked list containing N nodes, the task is to delete all the even nodes from the list.
+![imgbb](https://user-images.githubusercontent.com/83582194/170549999-93fe26a7-d2c1-40d4-907e-607386864df3.png)
+
 ~~~
 #include <stdio.h>
 #include <string.h>
