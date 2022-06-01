@@ -84,8 +84,8 @@ main()
 }
 ~~~
 
-##QUESTION NUMBER: 2
-###QUESTION: DOUBLE PROBING
+## QUESTION NUMBER: 2
+### QUESTION: DOUBLE PROBING
 ~~~
 #include <stdio.h>
 #include<stdlib.h>
