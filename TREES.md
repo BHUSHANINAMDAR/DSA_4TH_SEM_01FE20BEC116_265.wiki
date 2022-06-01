@@ -2161,8 +2161,8 @@ void inorder(node *T) {
 }
 ~~~
 
-##QUESTION NUMBER: 20
-###QUESTION: DESIGN A TREE TO GET COMMON ANCESTRY
+## QUESTION NUMBER: 20
+### QUESTION: DESIGN A TREE TO GET COMMON ANCESTRY
 ~~~
 #include <stdio.h>
 #include<stdlib.h>
@@ -2217,8 +2217,8 @@ int main()
 }
 ~~~
 
-##QUESTION NUMBER: 21
-###QUESTION: DESIGN AN AVL
+##  QUESTION NUMBER: 21
+### QUESTION: DESIGN AN AVL
 ~~~
 #include <stdio.h>
 #include <stdlib.h>
@@ -2423,8 +2423,8 @@ int main() {
 
 ~~~
 
-##QUESTION NUMBER: 22
-###QUESTION: DESIGN AN AVL WITH ALTERNATE METHOD
+## QUESTION NUMBER: 22
+### QUESTION: DESIGN AN AVL WITH ALTERNATE METHOD
 ~~~
 #include<stdio.h>
 #include<stdlib.h>
@@ -2509,8 +2509,8 @@ struct node *insert(struct node *ptr, int ikey )
 
 ~~~
 
-##QUESTION NUMBER: 23
-###QUESTION: DESIGN A TREE TO FIND SUM OF NODES
+## QUESTION NUMBER: 23
+### QUESTION: DESIGN A TREE TO FIND SUM OF NODES
 ~~~
 #include <stdio.h>
 #include <stdlib.h>
@@ -2601,8 +2601,8 @@ void printout(struct btnode *tree)
 
 ~~~
 
-##QUESTION NUMBER: 24
-###QUESTION: DESIGN A TREE TO COUNT LEAF NODE
+## QUESTION NUMBER: 24
+### QUESTION: DESIGN A TREE TO COUNT LEAF NODE
 ~~~
 
 #include <stdio.h>
