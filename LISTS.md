@@ -1,4 +1,5 @@
-1] Left Shift - SLL
+## 1] Left Shift - SLL
+~~~
 #include<stdio.h>
 #include<stdlib.h>
 
@@ -90,7 +91,9 @@ void main()
         }
     }
 }
-2] DLL
+~~~
+## 2] DLL
+~~~
 #include<stdio.h>
 #include<stdlib.h>
 
@@ -207,7 +210,9 @@ void main()
         }
     }
 }
-3] Reverse 2 Nodes in the given DLL
+~~~
+## 3] Reverse 2 Nodes in the given DLL
+~~~
 #include <stdio.h>
 #include <string.h>
 #include <math.h>
@@ -296,7 +301,9 @@ int main() {
     display(head);
     return 0;
 }
-4] Rotate DLL
+~~~
+## 4] Rotate DLL
+~~~
 #include <stdio.h>
 #include <string.h>
 #include <math.h>
@@ -391,8 +398,9 @@ int main() {
     }
     return 0;
 }
-
-5] Merge and sort SLL
+~~~
+## 5] Merge and sort SLL
+~~~
 #include<stdio.h>
 #include<stdlib.h>
 
@@ -506,7 +514,9 @@ void main()
     m_head = sort_ll(m_head);
     display(m_head);
 }
-6] DLL - Insert After function
+~~~
+## 6] DLL - Insert After function
+~~~
 #include<stdio.h>
 #include<stdlib.h>
 
@@ -606,3 +616,4 @@ int main()
     display(head);
     return 0;
 }
+~~~
